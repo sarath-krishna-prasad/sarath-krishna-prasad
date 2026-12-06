@@ -7,6 +7,7 @@ The systems I run at work stay private, which is normal for this kind of job. Wh
 ## Pinned
 
 - **[aws-emulator-keda-pipeline](https://github.com/sarathkrishna2018/aws-emulator-keda-pipeline)**: an SQS, KEDA, Bedrock, and DynamoDB pipeline run against the AWS Emulator and local Kubernetes, with a clear map of where the emulator stops being AWS.
+- **[eks-ca-inventory](https://github.com/sarathkrishna2018/eks-ca-inventory)**: a scanner for stale copies of an EKS cluster CA in kubeconfigs, Argo CD secrets, Terraform state, and CI files, plus the TLS experiments behind it.
 - **[ssosync-reuse-audit](https://github.com/sarathkrishna2018/ssosync-reuse-audit)**: a read-only check for IAM Identity Center users and groups that may have inherited access through a recycled e-mail address or group name.
 
 More are on the way. I add a repo here only when it runs and the write-up is done.
