@@ -10,6 +10,7 @@ The systems I run at work stay private, which is normal for this kind of job. Wh
 - **[ssosync-reuse-audit](https://github.com/sarath-krishna-prasad/ssosync-reuse-audit)**: a read-only check for IAM Identity Center users and groups that may have inherited access through a recycled e-mail address or group name.
 - **[cloudwatch-logs-retention-planner](https://github.com/sarath-krishna-prasad/cloudwatch-logs-retention-planner)**: an offline what-if for account-level CloudWatch Logs retention policies, and the Terraform drift they can cause on EKS log groups.
 - **[eks-ca-inventory](https://github.com/sarath-krishna-prasad/eks-ca-inventory)**: a scanner for stale copies of an EKS cluster CA in kubeconfigs, Argo CD secrets, Terraform state, and CI files, plus the TLS experiments behind it.
+- **[eks-gp3a-cost-lab](https://github.com/sarath-krishna-prasad/eks-gp3a-cost-lab)**: a cost calculator, a TRIM lab, and a Kubernetes API check for the new EBS gp3a volume type and Multi-AZ volumes, seen from an EKS PVC.
 
 More are on the way. I add a repo here only when it runs and the write-up is done.
 
